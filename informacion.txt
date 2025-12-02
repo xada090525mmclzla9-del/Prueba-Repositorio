@@ -1,0 +1,4 @@
+Mi proyecto con git
+fecha: 02/12/2025
+estudiante : Yul y Eve >:
+Materia: Metodologias Agiles y Frameworks
